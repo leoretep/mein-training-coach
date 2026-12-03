@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-01T22:14:29.842081",
+  "generated_at": "2026-12-03T03:26:25.002435",
   "version": "3.92",
   "scan_hours": 72,
   "retention_days": 8,
   "activities": [
-    {
-      "activity_id": "i213766589",
-      "date": "2026-11-23",
-      "type": "Run",
-      "name": "Abendlauf",
-      "interval_summary": [
-        "1x 37m32s 5:49"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "2252s@118bpm82rpm",
-          "duration_secs": 2252,
-          "avg_hr": 118,
-          "max_hr": 132,
-          "avg_cadence": 81.91496,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i216004436",
       "date": "2026-11-29",
@@ -151,6 +131,80 @@
           "max_hr": 123,
           "avg_cadence": 80.25,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i217525952",
+      "date": "2026-12-02",
+      "type": "VirtualRide",
+      "name": "MyWhoosh - Cities Loop",
+      "interval_summary": [
+        "1x 91s 187w",
+        "1x 59s 230w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 345,
+          "avg_power": 141,
+          "max_power": 245,
+          "avg_hr": 100,
+          "max_hr": 114,
+          "avg_cadence": 84.4087,
+          "zone": 2,
+          "training_load": 5.390625,
+          "decoupling": -3.781195
+        },
+        {
+          "type": "WORK",
+          "label": "91s@187w88rpm",
+          "duration_secs": 91,
+          "avg_power": 187,
+          "max_power": 252,
+          "avg_hr": 118,
+          "max_hr": 125,
+          "avg_cadence": 88.14286,
+          "zone": 4,
+          "training_load": 2.37226,
+          "decoupling": 6.709443
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 324,
+          "avg_power": 167,
+          "max_power": 292,
+          "avg_hr": 118,
+          "max_hr": 129,
+          "avg_cadence": 87.570984,
+          "zone": 3,
+          "training_load": 7.055664,
+          "decoupling": -13.1155
+        },
+        {
+          "type": "WORK",
+          "label": "59s@230w66rpm",
+          "duration_secs": 59,
+          "avg_power": 230,
+          "max_power": 323,
+          "avg_hr": 136,
+          "max_hr": 142,
+          "avg_cadence": 66.38983,
+          "zone": 5,
+          "training_load": 2.2908611,
+          "decoupling": 13.369075
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2975,
+          "avg_power": 124,
+          "max_power": 314,
+          "avg_hr": 109,
+          "max_hr": 144,
+          "avg_cadence": 69.19193,
+          "zone": 2,
+          "training_load": 45.825592,
+          "decoupling": 5.313578
         }
       ]
     }
