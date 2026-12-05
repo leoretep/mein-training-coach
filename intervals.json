@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:58:09.316212",
+  "generated_at": "2026-12-05T12:56:17.874605",
   "version": "3.92",
   "scan_hours": 72,
   "retention_days": 8,
@@ -298,6 +298,54 @@
           "max_hr": 120,
           "avg_cadence": 81.76786,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i218300241",
+      "date": "2026-12-04",
+      "type": "Run",
+      "name": "Lauf am Nachmittag",
+      "interval_summary": [
+        "1x 45m1s 5:22",
+        "1x 20s 5:45",
+        "1x 25s 4:16"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2701s@129bpm84rpm",
+          "duration_secs": 2701,
+          "avg_hr": 129,
+          "max_hr": 148,
+          "avg_cadence": 84.146515,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "20s@146bpm88rpm",
+          "duration_secs": 20,
+          "avg_hr": 146,
+          "max_hr": 150,
+          "avg_cadence": 88.45,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "25s@146bpm89rpm",
+          "duration_secs": 25,
+          "avg_hr": 146,
+          "max_hr": 153,
+          "avg_cadence": 88.84,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 152,
+          "max_hr": 152,
+          "avg_cadence": 82.0,
+          "zone": 2
         }
       ]
     }
