@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:56:17.874605",
+  "generated_at": "2026-12-06T12:53:34.934470",
   "version": "3.92",
   "scan_hours": 72,
   "retention_days": 8,
@@ -346,6 +346,34 @@
           "max_hr": 152,
           "avg_cadence": 82.0,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i218995381",
+      "date": "2026-12-06",
+      "type": "Run",
+      "name": "Mittagslauf",
+      "interval_summary": [
+        "1x 1h30m 5:22"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "5401s@137bpm84rpm",
+          "duration_secs": 5401,
+          "avg_hr": 137,
+          "max_hr": 147,
+          "avg_cadence": 83.93254,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3,
+          "avg_hr": 139,
+          "max_hr": 140,
+          "avg_cadence": 83.0,
+          "zone": 1
         }
       ]
     }
