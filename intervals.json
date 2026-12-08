@@ -1,83 +1,9 @@
 {
-  "generated_at": "2026-12-07T14:42:04.098441",
+  "generated_at": "2026-12-08T15:10:48.332260",
   "version": "3.92",
   "scan_hours": 72,
   "retention_days": 8,
   "activities": [
-    {
-      "activity_id": "i216004436",
-      "date": "2026-11-29",
-      "type": "Run",
-      "name": "Lunch Run",
-      "interval_summary": [
-        "5x 6m 6:00",
-        "1x 3m18s 5:59"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "360s@119bpm82rpm",
-          "duration_secs": 363,
-          "avg_hr": 112,
-          "max_hr": 125,
-          "avg_cadence": 81.71229,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "360s@119bpm82rpm",
-          "duration_secs": 365,
-          "avg_hr": 117,
-          "max_hr": 127,
-          "avg_cadence": 81.775345,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "360s@119bpm82rpm",
-          "duration_secs": 371,
-          "avg_hr": 119,
-          "max_hr": 128,
-          "avg_cadence": 81.93262,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "360s@119bpm82rpm",
-          "duration_secs": 347,
-          "avg_hr": 123,
-          "max_hr": 129,
-          "avg_cadence": 82.86167,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "360s@119bpm82rpm",
-          "duration_secs": 352,
-          "avg_hr": 126,
-          "max_hr": 134,
-          "avg_cadence": 82.443184,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "198s@127bpm83rpm",
-          "duration_secs": 198,
-          "avg_hr": 127,
-          "max_hr": 133,
-          "avg_cadence": 82.78788,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 132,
-          "max_hr": 132,
-          "avg_cadence": 82.0,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i217092035",
       "date": "2026-12-01",
@@ -373,6 +299,44 @@
           "avg_hr": 139,
           "max_hr": 140,
           "avg_cadence": 83.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i219578031",
+      "date": "2026-12-07",
+      "type": "Run",
+      "name": "Abendlauf",
+      "interval_summary": [
+        "1x 45m1s 5:43",
+        "1x 1m41s 5:47"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2701s@125bpm81rpm",
+          "duration_secs": 2701,
+          "avg_hr": 125,
+          "max_hr": 135,
+          "avg_cadence": 81.051926,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "101s@127bpm82rpm",
+          "duration_secs": 101,
+          "avg_hr": 127,
+          "max_hr": 130,
+          "avg_cadence": 82.346535,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 128,
+          "max_hr": 128,
+          "avg_cadence": 82.0,
           "zone": 1
         }
       ]
