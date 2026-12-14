@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:50:24.020382",
+  "generated_at": "2026-12-14T20:25:54.757128",
   "version": "3.92",
   "scan_hours": 72,
   "retention_days": 8,
@@ -583,6 +583,43 @@
           "duration_secs": 1,
           "avg_hr": 137,
           "max_hr": 137,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i222726687",
+      "date": "2026-12-14",
+      "type": "Run",
+      "name": "Abendlauf",
+      "interval_summary": [
+        "1x 45m1s 6:38",
+        "1x 5m12s 6:31"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2701s@110bpm80rpm",
+          "duration_secs": 2701,
+          "avg_hr": 110,
+          "max_hr": 141,
+          "avg_cadence": 80.43768,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "312s@114bpm82rpm",
+          "duration_secs": 312,
+          "avg_hr": 114,
+          "max_hr": 119,
+          "avg_cadence": 82.01603,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 113,
+          "max_hr": 113,
           "zone": 1
         }
       ]
